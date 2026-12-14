@@ -1,0 +1,6 @@
+{
+  "name": "Stagelight Trivia",
+  "description": "Live AI-hosted trivia game show with dynamic user-chosen host personalities, Google Search fact-grounding, expressive text-to-speech, and real-time voice conversations.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
